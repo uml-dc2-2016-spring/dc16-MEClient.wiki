@@ -20,7 +20,7 @@ A1 OK LOGIN completed.
 ```
 
 ### Selecting/examining a mailbox
-A1 SELECT INBOX
+A1 SELECT INBOX<br />
 A1 EXAMINE INBOX
 
 ##### Response (Gmail)
