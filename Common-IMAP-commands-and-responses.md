@@ -1,4 +1,4 @@
-## Command
+### Command
 A1 LOGIN MyLoginId MyP@ssw0rd
 
 ##### Response (Gmail)
