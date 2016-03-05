@@ -2,10 +2,10 @@
 A1 LOGIN MyLoginId MyP@ssw0rd
 
 ##### Response (Gmail)
-```
+<code>
 * CAPABILITY IMAP4rev1 UNSELECT IDLE NAMESPACE QUOTA ID XLIST CHILDREN X-GM-EXT-1 UIDPLUS ENABLE MOVE CONDSTORE ESEARCH UTF8=ACCEPT APPENDLIMIT=35882577 LIST-EXTENDED LIST-STATUS
 A1 OK MyLoginId@gmail.com authenticated (Success)
-```
+</code>
 
 ##### Response (Yahoo)
 ```
