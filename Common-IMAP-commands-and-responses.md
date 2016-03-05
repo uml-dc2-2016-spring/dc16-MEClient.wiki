@@ -1,6 +1,4 @@
-# Common IMAP commands and responses
-
-## Logging in
+# Logging in
 
 ### Command
 A1 LOGIN MyLoginId MyP@ssw0rd
