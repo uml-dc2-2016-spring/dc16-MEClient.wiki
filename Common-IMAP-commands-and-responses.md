@@ -1,5 +1,5 @@
 ### Logging in
-<b>A1 LOGIN MyLoginId MyP@ssw0rd</b>
+**A1 LOGIN MyLoginId MyP@ssw0rd**
 
 ##### Response (Gmail)
 ```
