@@ -1,5 +1,5 @@
 ### Logging in
-<font color="#2C01FF">A1 LOGIN MyLoginId MyP@ssw0rd</font>
+*A1 LOGIN MyLoginId MyP@ssw0rd*
 
 ##### Response (Gmail)
 ```
