@@ -18,7 +18,7 @@ A1 OK AUTHENTICATE completed - Mailbox size in bytes is 9644651
 * OK The Microsoft Exchange IMAP4 service is ready. [RABNADIAUABSADAANwBDAEEAMAAwADIAOAAuAG4AYQBtAHAAcgBkADAANwAuAHAAcgBvAGQALgBvAHUAdABsAG8AbwBrAC4AYwBvAG0A]
 A1 OK LOGIN completed.
 ```
-### Listing mailboxes in the account
+## Listing mailboxes in the account
 A1 LIST "" *
 
 ##### Response (Gmail)
@@ -77,7 +77,7 @@ A1 OK LIST completed
 A1 OK LIST completed.
 ```
 
-### Selecting/examining a mailbox
+## Selecting/examining a mailbox
 A1 SELECT INBOX<br />
 A1 EXAMINE INBOX
 
@@ -117,7 +117,7 @@ A1 OK [READ-WRITE] SELECT completed.
 ```
 
 
-### Downloading message header information
+## Downloading message header information
 A1 FETCH 1 (FLAGS BODY[HEADER.FIELDS (SUBJECT DATE FROM TO REPLY-TO)] UID)<br>
 A1 FETCH 1:20 (FLAGS BODY[HEADER.FIELDS (SUBJECT DATE FROM TO REPLY-TO)] UID)<br>
 A1 FETCH 1,2,4 (FLAGS BODY[HEADER.FIELDS (SUBJECT DATE FROM TO REPLY-TO)] UID)
