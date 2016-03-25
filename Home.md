@@ -2,8 +2,8 @@ List of common IMAP commands
 
 - [LOGIN][LOGIN]
 - [LIST][LIST]
-- SELECT/EXAMINE[SELECT, EXAMINE]
-- FETCH[FETCH]
+- [SELECT/EXAMINE][SELECT, EXAMINE]
+- [FETCH][FETCH]
 
 <!-- Links -->
 [LOGIN]: https://github.com/YongCho/dc16-MEClient/wiki/LOGIN
