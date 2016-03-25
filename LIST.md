@@ -6,7 +6,7 @@ LIST command is used to retrieve the list of the mailboxes in the account.
 A1 LIST "" *
 ```
 
-##### Response (imap.gmail.com)
+##### Response example (imap.gmail.com)
 ```
 * LIST (\HasChildren) "/" "INBOX"
 * LIST (\HasChildren) "/" "Inbox/test1"
@@ -22,7 +22,7 @@ A1 LIST "" *
 * LIST (\HasNoChildren \Trash) "/" "[Gmail]/Trash"
 A1 OK Success
 ```
-##### Response (mail.imap.yahoo.com)
+##### Response example (mail.imap.yahoo.com)
 ```
 * LIST (\Junk \HasNoChildren) "/" "Bulk Mail"
 * LIST (\Archive \HasNoChildren) "/" "Archive"
@@ -33,7 +33,7 @@ A1 OK Success
 A1 OK LIST completed
 ```
 
-##### Response (outlook.office365.com)
+##### Response example (outlook.office365.com)
 ```
 * LIST (\HasNoChildren) "/" Calendar
 * LIST (\HasNoChildren) "/" Clutter
