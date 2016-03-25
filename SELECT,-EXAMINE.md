@@ -1,6 +1,6 @@
 ##### Usage
 SELECT command is used to select a mailbox as the current 'working directory', as well as to retrieve certain status information from the mailbox. This command must be sent before certain commands that are specific to a mailbox, such as FETCH. <br />
-EXAMINE does the same thing as the SELECT except that it selects the mailbox as read-only. For example, in read-only mode, FETCHing a message body in the selected mailbox will not set \Seen flag to the message. Also, attempting to modify message attributes using STORE command will return error.
+EXAMINE does the same thing as the SELECT except that it selects the mailbox as read-only. For example, in read-only mode, FETCHing a message body in the selected mailbox will not set \Seen flag to the message. Also, attempting to modify a message's attributes using STORE command will return error.
 
 ##### Command example
 ```
