@@ -1,6 +1,7 @@
 ##### Usage
 FETCH command is used to retrieve a message. SELECT or EXAMINE command must be sent in order to designate a mailbox before sending this command.
 
+### Retrieving specific header information
 ##### Command example
 ```
 A1 FETCH 1 (FLAGS BODY[HEADER.FIELDS (SUBJECT DATE FROM TO REPLY-TO)] UID)
