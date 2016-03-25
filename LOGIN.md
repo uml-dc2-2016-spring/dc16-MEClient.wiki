@@ -1,5 +1,3 @@
-## LOGIN
-
 ##### Usage
 LOGIN command is used to authenticate the client with the server.
 
