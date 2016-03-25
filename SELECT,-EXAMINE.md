@@ -8,7 +8,7 @@ A1 SELECT INBOX
 A1 EXAMINE INBOX
 ```
 
-##### Response (imap.gmail.com)
+##### Response example (imap.gmail.com)
 ```
 * FLAGS (\Answered \Flagged \Draft \Deleted \Seen $NotPhishing $Phishing)
 * OK [PERMANENTFLAGS ()] Flags permitted.
@@ -20,7 +20,7 @@ A1 EXAMINE INBOX
 A1 OK [READ-ONLY] INBOX selected. (Success)
 ```
 
-##### Response (mail.imap.yahoo.com)
+##### Response example (mail.imap.yahoo.com)
 ```
 * 17 EXISTS
 * 0 RECENT
@@ -32,7 +32,7 @@ A1 OK [READ-ONLY] INBOX selected. (Success)
 A1 OK [READ-WRITE] SELECT completed; now in selected state
 ```
 
-##### Response (outlook.office365.com)
+##### Response example (outlook.office365.com)
 ```
 * 2845 EXISTS
 * 0 RECENT
