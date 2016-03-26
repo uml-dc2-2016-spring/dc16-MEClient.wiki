@@ -20,7 +20,7 @@ A1 EXAMINE INBOX
 A1 OK [READ-ONLY] INBOX selected. (Success)
 ```
 
-##### Response example (mail.imap.yahoo.com)
+##### Response example (imap.mail.yahoo.com)
 ```
 * 17 EXISTS
 * 0 RECENT
