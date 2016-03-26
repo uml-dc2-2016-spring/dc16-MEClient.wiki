@@ -23,7 +23,7 @@ Reply-To: yongjec <Yong_Cho@student.uml.edu>
 A1 OK Success
 ```
 
-##### Response example (mail.imap.yahoo.com)
+##### Response example (imap.mail.yahoo.com)
 ```
 * 1 FETCH (FLAGS (\Seen $NotJunk) UID 51 BODY[HEADER.FIELDS (SUBJECT DATE FROM TO REPLY-TO)] {190}
 From: yongjec <Yong_Cho@student.uml.edu>
