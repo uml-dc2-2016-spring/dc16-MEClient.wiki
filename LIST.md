@@ -22,7 +22,7 @@ A1 LIST "" *
 * LIST (\HasNoChildren \Trash) "/" "[Gmail]/Trash"
 A1 OK Success
 ```
-##### Response example (mail.imap.yahoo.com)
+##### Response example (imap.mail.yahoo.com)
 ```
 * LIST (\Junk \HasNoChildren) "/" "Bulk Mail"
 * LIST (\Archive \HasNoChildren) "/" "Archive"
