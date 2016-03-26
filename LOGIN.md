@@ -12,7 +12,7 @@ A1 LOGIN MyLoginId MyP@ssw0rd
 A1 OK MyLoginId@gmail.com authenticated (Success)
 ```
 
-##### Response example (mail.imap.yahoo.com)
+##### Response example (imap.mail.yahoo.com)
 ```
 * OK [CAPABILITY IMAP4rev1 ID NAMESPACE X-ID-ACLID UIDPLUS LITERAL+ CHILDREN XAPPLEPUSHSERVICE XYMHIGHESTMODSEQ AUTH=PLAIN AUTH=LOGIN AUTH=XOAUTH2 AUTH=XYMCOOKIE AUTH=XYMECOOKIE AUTH=XYMCOOKIEB64 AUTH=XYMPKI] IMAP4rev1 imapgate-1.8.1_01.20166 imap1013.mail.bf1.yahoo.com
 A1 OK AUTHENTICATE completed - Mailbox size in bytes is 9644651
