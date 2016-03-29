@@ -3,9 +3,9 @@ SEARCH command is used to retrieve message sequence numbers or UIDs that meet ce
 
 ##### Command example 1
 ```
-A1 UID SEARCH ALL<br />
-A1 SEARCH ALL<br />
-A1 UID SEARCH SEEN<br />
+A1 UID SEARCH ALL
+A1 SEARCH ALL
+A1 UID SEARCH SEEN
 ```
 
 ##### Response example (imap.gmail.com)
