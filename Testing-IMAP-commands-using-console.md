@@ -1,6 +1,6 @@
 - Download and install OpenSSL for Windows package. It can be downloaded from http://gnuwin32.sourceforge.net/packages/openssl.htm.
 
-- Open a command prompt.
+- Open a command prompt and navigate to the folder you installed the program (C:\Program Files (x86)\GnuWin32\bin\ by default).
 
 - Enter `openssl s_client -connect imap.gmail.com:993 -crlf`.
 
