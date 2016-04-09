@@ -4,6 +4,7 @@
 
 ##### IMAP Server
 - Enter `openssl s_client -connect imap.gmail.com:993 -crlf`.
+
 ##### SMTP Server
 - Enter 'openssl s_client -debug -starttls smtp -crlf -connect smtp-mail.outlook.com:587'
 
